@@ -9,3 +9,12 @@ Arquivos não rastreados:
 respostas.txt
 
 Nada adicionado ao commit, mas arquivos não rastreados presentes (use "git add" para rastrear)
+diff --git a/Tarefas.txt b/Tarefas.txt
+index ef65caf..1afaed5 100644
+--- a/Tarefas.txt
++++ b/Tarefas.txt
+@@ -1,3 +1,4 @@
+ Comprar pão
+ Estudar git
+ Fazer exercícios
++ler documentação Vercionamento
